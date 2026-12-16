@@ -30,6 +30,7 @@ A console-style edition of Peanuts Native, optimized for Snapdragon devices.
 - Per-game benchmark: estimated FPS range, recommended cap, resolution, driver, and heat risk before you play
 - Makk Benchmark with CPU, memory, and a 15-second FPS render test
 - Fast game build and fast shader preparation
+- Snapdragon max performance settings: chip-tier preset (Auto detects your Snapdragon/Adreno tier), Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off — all ON by default
 - 200-game catalog, including Jump Force, World War Z (experimental), and Tomb Raider: Definitive Edition
 - Lossless Scaling frame generation support (bring your own Lossless.dll)
 
