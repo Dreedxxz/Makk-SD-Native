@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
+  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#performance-optimizations">Performance</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
 </p>
 
 ## Screenshots
@@ -47,6 +47,28 @@
 - Snapdragon max performance settings: chip-tier preset (Auto detects your Snapdragon/Adreno tier), Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off — all ON by default
 - 200-game catalog, including Jump Force, World War Z (experimental), and Tomb Raider: Definitive Edition
 - Lossless Scaling frame generation support (bring your own Lossless.dll)
+
+## Performance optimizations
+
+Makk SD Native is not an emulator: each game's ARM64 code is rewritten to run natively on the phone CPU, its graphics are replayed on Vulkan, and its shaders are translated and prepared on the device. On top of that, this Snapdragon edition adds:
+
+- **Snapdragon max-performance preset** — chip-tier detection (8 Elite / 8 Gen 3, 8 Gen 2 / 8+ Gen 1, 865·870·888, 7 series and older) applying Handheld 720p, resolution scale by tier (1x / 0.75x / 0.5x), SGSR 1 upscaling, and fast cores ON
+- **Adreno texture compression** — reduces texture bandwidth on Adreno GPUs
+- **1 GB shader cache** — fewer shader recompiles and less stutter after the first run
+- **Thermal guard** — holds a steady frame rate while the phone is hot instead of oscillating
+- **GPU clock floor (KGSL)** — keeps GPU clocks up for max performance; a cooler helps, as this can add heat
+- **Async pipelines (PSO)** — asynchronous pipeline compilation to reduce shader-compile stutter
+- **Fast shader preparation** — wider startup shader compilation, ON by default
+- **Classic render passes OFF** — dynamic rendering path for Turnip drivers
+- **Turnip driver support** — install a Turnip build matched to your Adreno generation in Settings
+- **Per-game stable defaults** — heavy games default to a stable 30 FPS with SGSR 1 and async pipelines; Jump Force runs at its native 30 FPS pacing
+- **RAM saver** — on by default on 8 GB RAM and below, off on higher-RAM devices
+- **Generic ARMv8 tuning** — safe across Snapdragon generations
+- **Measured-FPS benchmark** — real FPS measured from your gameplay on this device (average, 1% low, peak), with estimates capped at each game's native frame pacing; frame generation is shown separately (for example 30→60 FG), never as native FPS
+- **Frame generation support** — Lossless Scaling frame generation with your own `Lossless.dll` (not bundled)
+- **Smooth browsing** — console home with cached HD background art, low-latency UI sounds, and lightweight HUD overlays that cost nothing when off
+
+Performance depends on the game, device, driver, and heat. No FPS or temperature is guaranteed. World War Z support is experimental. Your own game dumps, updates, keys, and firmware are required; none are included.
 
 ## Requirements
 
