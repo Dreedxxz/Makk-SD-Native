@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Makk SD Native banner" width="100%">
+  <img src="images/home-rdr.png" alt="Makk SD Native banner" width="100%">
 </p>
 
 <h1 align="center">Makk SD Native</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="release 0.2.2.39" src="https://img.shields.io/badge/release-0.2.2.39-ff6e00">
+  <img alt="release v1" src="https://img.shields.io/badge/release-v1-ff6e00">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
   <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
 </p>
@@ -234,17 +234,17 @@ Also available as [GAMES.md](GAMES.md).
 
 ## Screenshots
 
-| Home | Game details |
+| Home | Controller themes |
 |---|---|
-| ![Home](images/home.svg) | ![Details](images/details.svg) |
+| ![Home](images/home-rdr.png) | ![Controller themes](images/controller-themes.png) |
 
-| Gameplay HUD | Themes |
+| Makk Liquid Glass | Makk Gaming Theme |
 |---|---|
-| ![HUD](images/gameplay-hud.svg) | ![Themes](images/themes.svg) |
+| ![Makk Liquid Glass](images/makk-liquid-glass.png) | ![Makk Gaming Theme](images/makk-gaming-theme.png) |
 
-| Benchmark | Controller styles |
+| Fonts | Graphics performance |
 |---|---|
-| ![Benchmark](images/benchmark.svg) | ![Controller](images/controller.svg) |
+| ![Fonts](images/fonts.png) | ![Graphics performance](images/graphics-snapdragon.png) |
 
 ## Features
 
@@ -278,6 +278,8 @@ Makk SD Native is not an emulator: each game's ARM64 code is rewritten to run na
 - **Turnip driver support** — install a Turnip build matched to your Adreno generation in Settings
 - **Per-game stable defaults** — heavy games default to a stable 30 FPS with SGSR 1 and async pipelines; Jump Force runs at its native 30 FPS pacing
 - **RAM saver** — on by default on 8 GB RAM and below, off on higher-RAM devices
+- **Snapdragon 6 series tier** — 680 / 685 / 695 / 6 Gen 1 / 6s Gen 3 and older 6-series chips get Handheld 720p, 0.5x scale, SGSR 1, 30 FPS cap, 512 MB shader cache, RAM saver, Anti-OOM guard, and small-GMEM sysmem where applicable
+- **Adreno TBDR tuning and Anti-OOM guard** — tile-friendly barriers and file-backed shader pools for 6–8 GB phones
 - **Generic ARMv8 tuning** — safe across Snapdragon generations
 - **Measured-FPS benchmark** — real FPS measured from your gameplay on this device (average, 1% low, peak), with estimates capped at each game's native frame pacing; frame generation is shown separately (for example 30→60 FG), never as native FPS
 - **Frame generation support** — Lossless Scaling frame generation with your own `Lossless.dll` (not bundled)
@@ -299,7 +301,7 @@ See [GAMES.md](GAMES.md) for the full list of all 200 games in the catalog, with
 
 ## Download
 
-Get the latest APK from the [Releases](../../releases) page.
+Download **[Makk SD Native v1](../../releases/tag/v1)** — `Makk_SD_Native_v1.apk`.
 
 ## Install
 
