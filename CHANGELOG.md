@@ -1,6 +1,13 @@
 # Changelog
 
-## v0.2.2.39 (0.2.2.39)
-- PS5 browsing fixed: the icon row now scrolls full-width under the home margins with clipping off, so previous games stay visible on the left, only dimmed, instead of disappearing or being cut; after scrolling settles, the row snaps cleanly to the nearest game at the fixed anchor and selects it, like the PS5 home
-- Selected game stays pinned at its inset anchor while the row slides under it (touch swipe, tap, controller); Games label position, hero art full-bleed to the left edge, ultra HD game logo auto-download on Wi-Fi, battery 100% display and Philippine sun settings icon are unchanged
-- Fresh start: previous releases were removed and only this release is kept
+## v2 updated (0.2.3.1)
+- Rebuilt from the latest Makk Native base: per-theme Glass fix, Font color picker, movable HUD, adjustable Metal HUD and PC HUD with battery, RAM, and frame-generation FPS rows, and complete 200/200 hero and logo art
+- New-install defaults: PS5 Leonida Sunset theme, Liquid Glass Ultra on-screen controller, Metal HUD at 70% scale (existing choices are kept on update)
+- Snapdragon ultra performance presets and tiers, including the 6-series tier, Adreno TBDR tuning, Anti-OOM guard, RAM saver, and small-GMEM sysmem
+- Tablet UI scaling retained (phone to 13-inch tablet, up to 1.65x)
+
+## 0.2.2.40 (0.2.2.40)
+- New glass-orb startup intro: black stage, overhead light cone, glowing green glass sphere with M emblem, floor glow, bottom spark and lens streak, then MAKK letters and subtitle fade in, with the new 6.2-second startup sound
+- New customized Makk robot logo with the word Makk: launcher icon and animated in-app logo (bob, blink, antenna twinkle, sparkly game controllers), edition accent, no peanut and no circle ring
+- Settings icon redesigned as the Philippine sun with three stars, minimized minimalist in yellow, upper right beside search
+- PS5 browsing row with snap, hero art full-bleed, ultra HD game logo auto-download on Wi-Fi and battery 100% display unchanged
