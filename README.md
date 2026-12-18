@@ -238,6 +238,10 @@ Also available as [GAMES.md](GAMES.md).
 |---|---|
 | ![Home](images/home-rdr.png) | ![Controller themes](images/controller-themes.png) |
 
+| PS5 hub Home art (new) |
+|---|
+| ![PS5 hub Home art](images/home-art.jpg) |
+
 | Makk Liquid Glass | Makk Gaming Theme |
 |---|---|
 | ![Makk Liquid Glass](images/makk-liquid-glass.png) | ![Makk Gaming Theme](images/makk-gaming-theme.png) |
@@ -255,6 +259,8 @@ Metal HUD (left) and PC HUD (right), side by side. Sample values shown; the GPU 
 ## Features
 
 - PS5-style console home: squircle game icons, animated HD background art, Play / Details buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
+- **PS5 hub background art for all 200 games**: full, sharp and vibrant art with no square edges, a smooth dark gradient on the left like the PS5 console Home, and all 200 background artworks and title logos re-encoded ultra HD from their original sources
+- **Hold a game icon** for **Game settings** and **Rearrange**: icons jiggle, drag one and every icon in between slides aside, the row auto-scrolls at the screen edges, and your order is saved across restarts (controller: Y for the menu, D-pad left/right to move)
 - Auto HD background and game details (description and story) fetched by title name and cached for offline use
 - 11 console themes: 5 Liquid Glass, Liquid Glass Ultra, and 5 Gaming themes
 - Nothing Dot default font with a whole-app font picker (Apple-style, Samsung-style, Orbitron, Rajdhani, Exo 2, Chakra Petch, Space Grotesk)
