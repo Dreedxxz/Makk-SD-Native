@@ -1,6 +1,8 @@
 # Changelog
 
-## v2 updated (0.2.3.9)
+## v2 updated (0.2.3.10)
+- Title logos at a consistent size for all 200 games: transparent padding trimmed and visible logo sized evenly, fixing 27 tiny logos (Demon Slayer 2 about 2.4x larger)
+- Stronger PS5 left dim: deeper, smoother dark gradient on the left, clearly visible even on bright artwork; centre and right stay sharp and vibrant
 - PS5 hub background art for all 200 games: full art with no square edges or hard lines, smooth PS5-style dark gradient on the left, sharp and vibrant centre and right with no filter film
 - All 200 background artworks and 200 title logos re-encoded ultra HD from their original sources and decoded at full size; APK is about 40 MB larger because of the bundled art
 - Hold a game icon on the Home row for Game settings and Rearrange: jiggle, live reflow (every icon in between slides aside), edge auto-scroll, saved order across restarts; controller Y opens the menu, D-pad left/right moves the focused icon
