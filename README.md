@@ -259,6 +259,7 @@ Metal HUD (left) and PC HUD (right), side by side. Sample values shown; the GPU 
 ## Features
 
 - PS5-style console home: squircle game icons, animated HD background art, Play / Details buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
+- **Consistent title logos + stronger PS5 left dim**: every title logo is trimmed of transparent padding and sized evenly (27 tiny logos fixed, Demon Slayer 2 about 2.4x larger), and the left dark gradient is deeper and smoother even on bright artwork while the centre and right stay sharp and vibrant
 - **PS5 hub background art for all 200 games**: full, sharp and vibrant art with no square edges, a smooth dark gradient on the left like the PS5 console Home, and all 200 background artworks and title logos re-encoded ultra HD from their original sources
 - **Hold a game icon** for **Game settings** and **Rearrange**: icons jiggle, drag one and every icon in between slides aside, the row auto-scrolls at the screen edges, and your order is saved across restarts (controller: Y for the menu, D-pad left/right to move)
 - Auto HD background and game details (description and story) fetched by title name and cached for offline use
