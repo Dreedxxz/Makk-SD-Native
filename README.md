@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="release v1" src="https://img.shields.io/badge/release-v1-ff6e00">
+  <img alt="release v2" src="https://img.shields.io/badge/release-v2-ff6e00">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
   <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
 </p>
@@ -246,14 +246,20 @@ Also available as [GAMES.md](GAMES.md).
 |---|---|
 | ![Fonts](images/fonts.png) | ![Graphics performance](images/graphics-snapdragon.png) |
 
+| Metal HUD | PC HUD |
+|---|---|
+| ![Metal and PC HUD](images/hud-metal-pc.png) | ![Metal and PC HUD](images/hud-metal-pc.png) |
+
+Metal HUD (left) and PC HUD (right), side by side. Sample values shown; the GPU name is detected automatically on each device, and the Adreno name in this picture is from a Black Shark sample device. Both styles can show battery, RAM, and frame-generation FPS (base FPS to generated FPS).
+
 ## Features
 
 - PS5-style console home: squircle game icons, animated HD background art, Play / Details buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
 - Auto HD background and game details (description and story) fetched by title name and cached for offline use
 - 11 console themes: 5 Liquid Glass, Liquid Glass Ultra, and 5 Gaming themes
 - Nothing Dot default font with a whole-app font picker (Apple-style, Samsung-style, Orbitron, Rajdhani, Exo 2, Chakra Petch, Space Grotesk)
-- 9 HUD styles including Nothing Dot, with original FPS and frame-generation FPS
-- 12 on-screen controller styles (shape-based, not just recolors)
+- Adjustable Metal HUD and PC HUD styles (position, scale 70-150%, opacity, update rate, per-game override, live preview) with battery, RAM, and frame-generation FPS rows, plus the classic HUD styles
+- 12 on-screen controller styles (shape-based, not just recolors); Liquid Glass Ultra is the default controller on new installs
 - Console startup animation with sound, and low-latency UI sounds
 - Per-game benchmark: real measured FPS from your gameplay on this device (average, 1% low, peak), estimates capped at each game's native frame pacing (Jump Force 30 FPS native, frame generation shown separately)
 - Makk Benchmark with CPU, memory, and a 15-second FPS render test
@@ -284,6 +290,9 @@ Makk SD Native is not an emulator: each game's ARM64 code is rewritten to run na
 - **Measured-FPS benchmark** — real FPS measured from your gameplay on this device (average, 1% low, peak), with estimates capped at each game's native frame pacing; frame generation is shown separately (for example 30→60 FG), never as native FPS
 - **Frame generation support** — Lossless Scaling frame generation with your own `Lossless.dll` (not bundled)
 - **Smooth browsing** — console home with cached HD background art, low-latency UI sounds, and lightweight HUD overlays that cost nothing when off
+
+- **AutoSettings** — the best installed driver is selected automatically and per-game performance defaults are applied only where you have not chosen your own settings; your explicit choices are always kept
+- **New-install defaults** — PS5 Leonida Sunset theme, Liquid Glass Ultra on-screen controller, and Metal HUD at 70% scale. These apply only to new installs and unset options; updating keeps your current theme, controller, and HUD choices
 
 Performance depends on the game, device, driver, and heat. No FPS or temperature is guaranteed. World War Z support is experimental. Your own game dumps, updates, keys, and firmware are required; none are included.
 
