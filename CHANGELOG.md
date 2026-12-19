@@ -1,6 +1,11 @@
 # Changelog
 
-## v2 updated (0.2.3.11)
+## 0.2.3.12
+
+- **Rescan fix on the empty-library Home** — tapping **Rescan** now rescans the current Games folder in place and always answers on the card ("Scanning…", then "Last scan: no games found" or how many games were found), the card no longer jumps while scanning, the buttons have larger tap targets, and controller focus starts on Rescan so a confirm press never opens the folder picker by accident. **Choose Games Folder** is the only button that opens the picker. Settings scrolling no longer shows ghost text at the top edge
+
+
+## v2 updated (0.2.3.12)
 - Title logos at a consistent size for all 200 games: transparent padding trimmed and visible logo sized evenly, fixing 27 tiny logos (Demon Slayer 2 about 2.4x larger)
 - Stronger PS5 left dim: deeper, smoother dark gradient on the left, clearly visible even on bright artwork; centre and right stay sharp and vibrant
 - PS5 hub background art for all 200 games: full art with no square edges or hard lines, smooth PS5-style dark gradient on the left, sharp and vibrant centre and right with no filter film
