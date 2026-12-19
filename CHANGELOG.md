@@ -1,6 +1,6 @@
 # Changelog
 
-## v2 updated (0.2.3.10)
+## v2 updated (0.2.3.11)
 - Title logos at a consistent size for all 200 games: transparent padding trimmed and visible logo sized evenly, fixing 27 tiny logos (Demon Slayer 2 about 2.4x larger)
 - Stronger PS5 left dim: deeper, smoother dark gradient on the left, clearly visible even on bright artwork; centre and right stay sharp and vibrant
 - PS5 hub background art for all 200 games: full art with no square edges or hard lines, smooth PS5-style dark gradient on the left, sharp and vibrant centre and right with no filter film
